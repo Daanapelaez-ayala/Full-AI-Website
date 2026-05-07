@@ -3,14 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FitFlow - Personalized Fitness Companion</title>
+    <title>Fitbuild - Personalized Fitness Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="logo">🏋️ FitFlow</div>
+            <div class="logo">🏋️ Fitbuild</div>
             <ul class="nav-menu">
                 <li><a href="#workout">Workout</a></li>
                 <li><a href="#gadgets">Gadgets</a></li>
@@ -24,6 +27,7 @@
         <div class="hero-content">
             <h1>Your Personalized Fitness Journey Starts Here!</h1>
             <p>Get custom workout routines based on your body measurements</p>
+            <p class="mission-statement">Our mission is to help you build strength, confidence, and joy with smart workouts, gear you love, and gyms that feel like home.</p>
         </div>
     </section>
 
@@ -74,9 +78,18 @@
             <h2>⌚ Cool Fitness Gadgets</h2>
             <p class="section-subtitle">Check out the latest and greatest fitness technology</p>
             
+            <div class="gadgets-tabs">
+                <button type="button" class="gadget-tab active" data-category="Smart Tech">Smart Tech</button>
+                <button type="button" class="gadget-tab" data-category="Recovery">Recovery</button>
+                <button type="button" class="gadget-tab" data-category="Home Gym">Home Gym</button>
+                <button type="button" class="gadget-tab" data-category="Shop">Shop</button>
+            </div>
+            
             <div id="gadgetsContainer" class="gadgets-grid">
                 <!-- Gadgets loaded from JSON -->
             </div>
+            
+          
         </div>
     </section>
 
@@ -96,7 +109,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2026 FitFlow - Your Personal Fitness Companion | Stay Active, Stay Healthy! 💪</p>
+        <p>&copy; 2026 Fitbuild - Your Personal Fitness Companion | Stay Active, Stay Healthy! 💪</p>
     </footer>
 
     <script src="js/script.js"></script>

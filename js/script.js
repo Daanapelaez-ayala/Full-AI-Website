@@ -1,12 +1,22 @@
 // Load gadgets data
-async function loadGadgets() {
+async function loadGadgets(category = 'Smart Tech') {
     try {
         const response = await fetch('js/gadgets.json');
         const data = await response.json();
-        displayGadgets(data.gadgets);
+        window.gadgetData = data.gadgets || [];
+        const filtered = window.gadgetData.filter(gadget => gadget.category === category);
+        displayGadgets(filtered);
     } catch (error) {
         console.error('Error loading gadgets:', error);
+        window.gadgetData = [];
     }
+}
+
+// Shopping cart state
+const cart = [];
+
+function formatPrice(value) {
+    return '$' + value.toFixed(2);
 }
 
 // Display gadgets
@@ -18,8 +28,11 @@ function displayGadgets(gadgets) {
         const card = document.createElement('div');
         card.className = 'gadget-card';
         card.innerHTML = `
-            <div class="gadget-icon">${gadget.icon}</div>
+            <div class="gadget-image-wrapper">
+                <img src="${gadget.image}" alt="${gadget.name}">
+            </div>
             <div class="gadget-content">
+                <div class="gadget-icon">${gadget.icon}</div>
                 <h3>${gadget.name}</h3>
                 <p>${gadget.description}</p>
                 <p class="price">${gadget.price}</p>
@@ -27,10 +40,96 @@ function displayGadgets(gadgets) {
                 <ul style="margin-left: 1rem; color: #666;">
                     ${gadget.features.map(f => `<li>✓ ${f}</li>`).join('')}
                 </ul>
+                <div class="gadget-actions">
+                    <a class="gadget-link" href="${gadget.link}" target="_blank" rel="noopener">View Gadget</a>
+                    <button type="button" class="gadget-button" onclick="addToCart(${gadget.id})">Add to Cart</button>
+                </div>
             </div>
         `;
         container.appendChild(card);
     });
+}
+
+function addToCart(id) {
+    const product = window.gadgetData.find(item => item.id === id);
+    if (!product) return;
+
+    const existing = cart.find(item => item.id === id);
+    if (existing) {
+        existing.quantity += 1;
+    } else {
+        cart.push({ ...product, quantity: 1 });
+    }
+    renderCart();
+}
+
+function updateQuantity(id, delta) {
+    const item = cart.find(product => product.id === id);
+    if (!item) return;
+    item.quantity += delta;
+    if (item.quantity < 1) {
+        removeFromCart(id);
+        return;
+    }
+    renderCart();
+}
+
+function removeFromCart(id) {
+    const index = cart.findIndex(product => product.id === id);
+    if (index !== -1) {
+        cart.splice(index, 1);
+    }
+    renderCart();
+}
+
+function clearCart() {
+    cart.length = 0;
+    renderCart();
+}
+
+function renderCart() {
+    const itemsContainer = document.getElementById('cartItems');
+    const totalDisplay = document.getElementById('cartTotal');
+    let total = 0;
+
+    if (!itemsContainer) return;
+
+    if (cart.length === 0) {
+        itemsContainer.innerHTML = '<p class="empty-cart">Your cart is empty. Add products from the Shop tab to see your total.</p>';
+        totalDisplay.textContent = '$0.00';
+        return;
+    }
+
+    itemsContainer.innerHTML = cart.map(item => {
+        const itemTotal = item.priceValue * item.quantity;
+        total += itemTotal;
+        return `
+            <div class="cart-item">
+                <div class="cart-item-info">
+                    <div class="cart-item-title">${item.name}</div>
+                    <div class="cart-item-meta">${item.quantity} × ${formatPrice(item.priceValue)} = ${formatPrice(itemTotal)}</div>
+                </div>
+                <div class="cart-item-controls">
+                    <button type="button" class="cart-item-button" onclick="updateQuantity(${item.id}, -1)">-</button>
+                    <span>${item.quantity}</span>
+                    <button type="button" class="cart-item-button" onclick="updateQuantity(${item.id}, 1)">+</button>
+                    <button type="button" class="cart-item-remove" onclick="removeFromCart(${item.id})">Remove</button>
+                </div>
+            </div>
+        `;
+    }).join('');
+
+    totalDisplay.textContent = formatPrice(total);
+}
+
+function checkoutCart() {
+    if (cart.length === 0) {
+        alert('Your cart is empty. Add a product before checkout.');
+        return;
+    }
+    const total = cart.reduce((sum, item) => sum + item.quantity * item.priceValue, 0);
+    alert(`Thanks for shopping with Fitbuild! Your order total is ${formatPrice(total)}.`);
+    clearCart();
 }
 
 // Load gyms data
@@ -187,6 +286,26 @@ function findNearbyGyms() {
 
 // Initialize on page load
 document.addEventListener('DOMContentLoaded', function() {
-    loadGadgets();
+    setupGadgetTabs();
+    const activeTab = document.querySelector('.gadget-tab.active');
+    loadGadgets(activeTab?.dataset.category || 'Smart Tech');
+    renderCart();
     loadGyms();
 });
+
+function setupGadgetTabs() {
+    const tabs = document.querySelectorAll('.gadget-tab');
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            tabs.forEach(button => button.classList.remove('active'));
+            tab.classList.add('active');
+            const category = tab.dataset.category;
+            if (window.gadgetData && window.gadgetData.length) {
+                const filtered = window.gadgetData.filter(gadget => gadget.category === category);
+                displayGadgets(filtered);
+            } else {
+                loadGadgets(category);
+            }
+        });
+    });
+}

@@ -3,82 +3,146 @@
     {
       "id": 1,
       "name": "Smart Fitness Watch",
+      "category": "Smart Tech",
       "icon": "⌚",
+      "image": "https://images.unsplash.com/photo-1519861150157-2a3963d2c582?auto=format&fit=crop&w=900&q=80",
       "description": "Track your heart rate, steps, calories, and sleep patterns. Sync with your phone for real-time notifications.",
       "price": "$199.99",
+      "priceValue": 199.99,
+      "link": "https://www.example.com/smart-watch",
       "features": ["Heart Rate Monitor", "GPS Tracking", "7-day Battery"]
     },
     {
       "id": 2,
       "name": "Wireless Earbuds",
+      "category": "Smart Tech",
       "icon": "🎧",
+      "image": "https://images.unsplash.com/photo-1511556672213-cb3301aa8479?auto=format&fit=crop&w=900&q=80",
       "description": "Premium sound quality with noise cancellation. Perfect for workouts with secure fit design.",
       "price": "$129.99",
+      "priceValue": 129.99,
+      "link": "https://www.example.com/wireless-earbuds",
       "features": ["Noise Cancellation", "8-hour Battery", "Waterproof"]
     },
     {
       "id": 3,
       "name": "Smart Scale",
+      "category": "Smart Tech",
       "icon": "⚖️",
+      "image": "https://images.unsplash.com/photo-1580941399918-46eabe6f9ff9?auto=format&fit=crop&w=900&q=80",
       "description": "Measures weight, body fat percentage, muscle mass, and BMI. Tracks progress over time with app integration.",
       "price": "$79.99",
+      "priceValue": 79.99,
+      "link": "https://www.example.com/smart-scale",
       "features": ["Body Composition Analysis", "Cloud Sync", "Multiple User Profiles"]
     },
     {
       "id": 4,
-      "name": "Resistance Bands Set",
-      "icon": "💪",
-      "description": "5 different resistance levels for total body workouts. Portable and versatile for any fitness level.",
-      "price": "$34.99",
-      "features": ["5 Resistance Levels", "Portable Bag", "Lifetime Warranty"]
+      "name": "Fitness Ring",
+      "category": "Smart Tech",
+      "icon": "💍",
+      "image": "https://images.unsplash.com/photo-1543168250-8ba8f6e5e1f5?auto=format&fit=crop&w=900&q=80",
+      "description": "Smart ring that tracks sleep, recovery, and workout intensity with discreet comfort.",
+      "price": "$229.00",
+      "priceValue": 229.00,
+      "link": "https://www.example.com/fitness-ring",
+      "features": ["Sleep Tracking", "Recovery Score", "Lightweight Design"]
     },
     {
       "id": 5,
-      "name": "Foam Roller",
-      "icon": "🔄",
-      "description": "High-density foam roller for muscle recovery and myofascial release. Reduces soreness and improves flexibility.",
-      "price": "$44.99",
-      "features": ["3-in-1 Design", "Grid Pattern", "Lightweight"]
-    },
-    {
-      "id": 6,
-      "name": "Jump Rope Pro",
-      "icon": "🪢",
-      "description": "Speed adjustable jump rope with counter. Great for cardio and warm-ups. Durable bearings and cable.",
-      "price": "$39.99",
-      "features": ["Counter", "Adjustable Speed", "Professional Grade"]
-    },
-    {
-      "id": 7,
-      "name": "Yoga Mat Pro",
-      "icon": "🧘",
-      "description": "Non-slip, eco-friendly yoga mat with alignment guides. 6mm thick for comfort and support.",
-      "price": "$59.99",
-      "features": ["Non-Slip Surface", "Alignment Guides", "Eco-Friendly"]
-    },
-    {
-      "id": 8,
-      "name": "Weighted Vest",
-      "icon": "🦺",
-      "description": "Adjustable weighted vest (up to 20kg) for added resistance during cardio and strength training.",
-      "price": "$149.99",
-      "features": ["Adjustable Weight", "Breathable Material", "One Size Fits Most"]
-    },
-    {
-      "id": 9,
       "name": "Smart Water Bottle",
+      "category": "Smart Tech",
       "icon": "💧",
+      "image": "https://images.unsplash.com/photo-1533416955086-4e2c60c1e1b2?auto=format&fit=crop&w=900&q=80",
       "description": "Tracks your hydration with LED reminders. Syncs with fitness apps and monitors daily water intake.",
       "price": "$54.99",
+      "priceValue": 54.99,
+      "link": "https://www.example.com/smart-water-bottle",
       "features": ["Hydration Tracking", "LED Reminders", "App Integration"]
     },
     {
-      "id": 10,
+      "id": 6,
+      "name": "Protein Powder Blend",
+      "category": "Shop",
+      "icon": "🥤",
+      "image": "https://images.unsplash.com/photo-1554284126-aa88f22d8d62?auto=format&fit=crop&w=900&q=80",
+      "description": "Delicious whey protein blend for muscle recovery, energy, and powerful workouts.",
+      "price": "$39.99",
+      "priceValue": 39.99,
+      "link": "https://www.example.com/protein-powder",
+      "features": ["24g Protein", "Low Sugar", "Vanilla Flavor"]
+    },
+    {
+      "id": 7,
       "name": "Adjustable Dumbbells",
+      "category": "Home Gym",
       "icon": "🏋️",
+      "image": "https://images.unsplash.com/photo-1517964603305-5c30b30e1174?auto=format&fit=crop&w=900&q=80",
       "description": "Compact dumbbells with quick weight adjustment. Save space in your home gym with 5-25kg range.",
       "price": "$299.99",
+      "priceValue": 299.99,
+      "link": "https://www.example.com/adjustable-dumbbells",
       "features": ["Quick Adjust", "Space Saving", "Professional Grade"]
+    },
+    {
+      "id": 8,
+      "name": "Kettlebell Set",
+      "category": "Shop",
+      "icon": "🛠️",
+      "image": "https://images.unsplash.com/photo-1598032897012-40d1bea6d08d?auto=format&fit=crop&w=900&q=80",
+      "description": "Heavy-duty kettlebell set for strength and conditioning workouts at home.",
+      "price": "$84.99",
+      "priceValue": 84.99,
+      "link": "https://www.example.com/kettlebell-set",
+      "features": ["Multiple Weights", "Durable Cast Iron", "Non-Slip Grip"]
+    },
+    {
+      "id": 9,
+      "name": "Yoga Mat Pro",
+      "category": "Recovery",
+      "icon": "🧘",
+      "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1f?auto=format&fit=crop&w=900&q=80",
+      "description": "Non-slip, eco-friendly yoga mat with alignment guides. 6mm thick for comfort and support.",
+      "price": "$59.99",
+      "priceValue": 59.99,
+      "link": "https://www.example.com/yoga-mat",
+      "features": ["Non-Slip Surface", "Alignment Guides", "Eco-Friendly"]
+    },
+    {
+      "id": 10,
+      "name": "Foam Roller",
+      "category": "Recovery",
+      "icon": "🔄",
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
+      "description": "High-density foam roller for muscle recovery and myofascial release. Reduces soreness and improves flexibility.",
+      "price": "$44.99",
+      "priceValue": 44.99,
+      "link": "https://www.example.com/foam-roller",
+      "features": ["3-in-1 Design", "Grid Pattern", "Lightweight"]
+    },
+    {
+      "id": 11,
+      "name": "Resistance Bands Set",
+      "category": "Recovery",
+      "icon": "💪",
+      "image": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=900&q=80",
+      "description": "5 different resistance levels for total body workouts. Portable and versatile for any fitness level.",
+      "price": "$34.99",
+      "priceValue": 34.99,
+      "link": "https://www.example.com/resistance-bands",
+      "features": ["5 Resistance Levels", "Portable Bag", "Lifetime Warranty"]
+    },
+    {
+      "id": 12,
+      "name": "Weighted Vest",
+      "category": "Home Gym",
+      "icon": "🦺",
+      "image": "https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=900&q=80",
+      "description": "Adjustable weighted vest (up to 20kg) for added resistance during cardio and strength training.",
+      "price": "$149.99",
+      "priceValue": 149.99,
+      "link": "https://www.example.com/weighted-vest",
+      "features": ["Adjustable Weight", "Breathable Material", "One Size Fits Most"]
     }
   ]
 }
