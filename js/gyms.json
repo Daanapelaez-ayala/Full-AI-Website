@@ -1,0 +1,70 @@
+{
+  "gyms": [
+    {
+      "id": 1,
+      "name": "PowerHouse Fitness",
+      "icon": "💪",
+      "address": "123 Main Street, Downtown",
+      "distance": "0.5 km",
+      "rating": 4.8,
+      "hours": "5 AM - 10 PM",
+      "amenities": ["Free WiFi", "Locker Room", "Personal Trainers", "Pool"],
+      "phone": "(555) 123-4567"
+    },
+    {
+      "id": 2,
+      "name": "CrossFit Elite",
+      "icon": "🏋️",
+      "address": "456 Fitness Ave, Midtown",
+      "distance": "1.2 km",
+      "rating": 4.9,
+      "hours": "6 AM - 9 PM",
+      "amenities": ["CrossFit Classes", "Coaching", "Competition Equipment"],
+      "phone": "(555) 234-5678"
+    },
+    {
+      "id": 3,
+      "name": "Yoga Flow Studio",
+      "icon": "🧘",
+      "address": "789 Zen Lane, Uptown",
+      "distance": "2.1 km",
+      "rating": 4.7,
+      "hours": "6 AM - 8 PM",
+      "amenities": ["Yoga Classes", "Meditation Room", "Sauna", "Herbal Tea Bar"],
+      "phone": "(555) 345-6789"
+    },
+    {
+      "id": 4,
+      "name": "FitPlex Training Center",
+      "icon": "🏢",
+      "address": "321 Sport Drive, West End",
+      "distance": "1.8 km",
+      "rating": 4.6,
+      "hours": "24 Hours",
+      "amenities": ["24/7 Access", "Classes", "Childcare", "Smoothie Bar"],
+      "phone": "(555) 456-7890"
+    },
+    {
+      "id": 5,
+      "name": "Speed & Agility Lab",
+      "icon": "⚡",
+      "address": "654 Track Road, North District",
+      "distance": "3.2 km",
+      "rating": 4.5,
+      "hours": "7 AM - 9 PM",
+      "amenities": ["Track", "Agility Training", "Sports Rehab", "Video Analysis"],
+      "phone": "(555) 567-8901"
+    },
+    {
+      "id": 6,
+      "name": "Aquatic Fitness Center",
+      "icon": "🏊",
+      "address": "987 Wave Boulevard, Riverside",
+      "distance": "2.5 km",
+      "rating": 4.8,
+      "hours": "6 AM - 10 PM",
+      "amenities": ["Olympic Pool", "Aqua Classes", "Sauna", "Steam Room"],
+      "phone": "(555) 678-9012"
+    }
+  ]
+}

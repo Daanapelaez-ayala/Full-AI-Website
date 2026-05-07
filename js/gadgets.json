@@ -1,0 +1,84 @@
+{
+  "gadgets": [
+    {
+      "id": 1,
+      "name": "Smart Fitness Watch",
+      "icon": "⌚",
+      "description": "Track your heart rate, steps, calories, and sleep patterns. Sync with your phone for real-time notifications.",
+      "price": "$199.99",
+      "features": ["Heart Rate Monitor", "GPS Tracking", "7-day Battery"]
+    },
+    {
+      "id": 2,
+      "name": "Wireless Earbuds",
+      "icon": "🎧",
+      "description": "Premium sound quality with noise cancellation. Perfect for workouts with secure fit design.",
+      "price": "$129.99",
+      "features": ["Noise Cancellation", "8-hour Battery", "Waterproof"]
+    },
+    {
+      "id": 3,
+      "name": "Smart Scale",
+      "icon": "⚖️",
+      "description": "Measures weight, body fat percentage, muscle mass, and BMI. Tracks progress over time with app integration.",
+      "price": "$79.99",
+      "features": ["Body Composition Analysis", "Cloud Sync", "Multiple User Profiles"]
+    },
+    {
+      "id": 4,
+      "name": "Resistance Bands Set",
+      "icon": "💪",
+      "description": "5 different resistance levels for total body workouts. Portable and versatile for any fitness level.",
+      "price": "$34.99",
+      "features": ["5 Resistance Levels", "Portable Bag", "Lifetime Warranty"]
+    },
+    {
+      "id": 5,
+      "name": "Foam Roller",
+      "icon": "🔄",
+      "description": "High-density foam roller for muscle recovery and myofascial release. Reduces soreness and improves flexibility.",
+      "price": "$44.99",
+      "features": ["3-in-1 Design", "Grid Pattern", "Lightweight"]
+    },
+    {
+      "id": 6,
+      "name": "Jump Rope Pro",
+      "icon": "🪢",
+      "description": "Speed adjustable jump rope with counter. Great for cardio and warm-ups. Durable bearings and cable.",
+      "price": "$39.99",
+      "features": ["Counter", "Adjustable Speed", "Professional Grade"]
+    },
+    {
+      "id": 7,
+      "name": "Yoga Mat Pro",
+      "icon": "🧘",
+      "description": "Non-slip, eco-friendly yoga mat with alignment guides. 6mm thick for comfort and support.",
+      "price": "$59.99",
+      "features": ["Non-Slip Surface", "Alignment Guides", "Eco-Friendly"]
+    },
+    {
+      "id": 8,
+      "name": "Weighted Vest",
+      "icon": "🦺",
+      "description": "Adjustable weighted vest (up to 20kg) for added resistance during cardio and strength training.",
+      "price": "$149.99",
+      "features": ["Adjustable Weight", "Breathable Material", "One Size Fits Most"]
+    },
+    {
+      "id": 9,
+      "name": "Smart Water Bottle",
+      "icon": "💧",
+      "description": "Tracks your hydration with LED reminders. Syncs with fitness apps and monitors daily water intake.",
+      "price": "$54.99",
+      "features": ["Hydration Tracking", "LED Reminders", "App Integration"]
+    },
+    {
+      "id": 10,
+      "name": "Adjustable Dumbbells",
+      "icon": "🏋️",
+      "description": "Compact dumbbells with quick weight adjustment. Save space in your home gym with 5-25kg range.",
+      "price": "$299.99",
+      "features": ["Quick Adjust", "Space Saving", "Professional Grade"]
+    }
+  ]
+}

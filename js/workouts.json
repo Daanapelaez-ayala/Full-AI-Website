@@ -1,0 +1,185 @@
+{
+  "workoutPlans": {
+    "beginner_normal": {
+      "title": "🌟 Beginner Full Body Workout Plan",
+      "description": "Perfect for starting your fitness journey!",
+      "days": [
+        {
+          "day": "Monday",
+          "focus": "Upper Body",
+          "exercises": [
+            "Push-ups: 3 sets x 8-10 reps",
+            "Dumbbell Rows: 3 sets x 10 reps",
+            "Bench Press: 3 sets x 10 reps",
+            "Shoulder Press: 3 sets x 8 reps"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "focus": "Lower Body",
+          "exercises": [
+            "Squats: 3 sets x 12 reps",
+            "Lunges: 3 sets x 10 reps per leg",
+            "Leg Press: 3 sets x 12 reps",
+            "Leg Curls: 3 sets x 10 reps"
+          ]
+        },
+        {
+          "day": "Friday",
+          "focus": "Full Body & Cardio",
+          "exercises": [
+            "Running/Walking: 20-30 minutes",
+            "Planks: 3 sets x 30 seconds",
+            "Burpees: 3 sets x 10 reps",
+            "Mountain Climbers: 3 sets x 20 reps"
+          ]
+        }
+      ]
+    },
+    "beginner_overweight": {
+      "title": "🌟 Beginner Low-Impact Workout",
+      "description": "Gentle on joints, great for building foundation",
+      "days": [
+        {
+          "day": "Monday",
+          "focus": "Light Cardio",
+          "exercises": [
+            "Walking: 30-40 minutes",
+            "Swimming: 15-20 minutes",
+            "Elliptical: 20 minutes"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "focus": "Strength Building",
+          "exercises": [
+            "Wall Push-ups: 3 sets x 8 reps",
+            "Seated Rows: 3 sets x 10 reps",
+            "Leg Press (Light): 3 sets x 12 reps",
+            "Arm Circles: 3 sets x 15 reps"
+          ]
+        },
+        {
+          "day": "Friday",
+          "focus": "Flexibility",
+          "exercises": [
+            "Yoga: 30 minutes",
+            "Stretching: 15 minutes",
+            "Pilates: 20 minutes"
+          ]
+        }
+      ]
+    },
+    "intermediate_normal": {
+      "title": "💪 Intermediate Split Routine",
+      "description": "Time to level up with targeted muscle groups!",
+      "days": [
+        {
+          "day": "Monday",
+          "focus": "Chest & Triceps",
+          "exercises": [
+            "Bench Press: 4 sets x 8-10 reps",
+            "Incline Dumbbell Press: 3 sets x 10 reps",
+            "Dips: 3 sets x 8-10 reps",
+            "Tricep Rope Pushdown: 3 sets x 12 reps"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "focus": "Back & Biceps",
+          "exercises": [
+            "Deadlifts: 3 sets x 5-6 reps",
+            "Barbell Rows: 4 sets x 8 reps",
+            "Barbell Curls: 3 sets x 8-10 reps",
+            "Lat Pulldowns: 3 sets x 10 reps"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "focus": "Legs",
+          "exercises": [
+            "Squats: 4 sets x 8-10 reps",
+            "Romanian Deadlifts: 3 sets x 8 reps",
+            "Leg Press: 3 sets x 10 reps",
+            "Leg Curls: 3 sets x 10 reps"
+          ]
+        },
+        {
+          "day": "Friday",
+          "focus": "Shoulders & Core",
+          "exercises": [
+            "Military Press: 4 sets x 8 reps",
+            "Lateral Raises: 3 sets x 12 reps",
+            "Weighted Planks: 3 sets x 45 seconds",
+            "Cable Crunches: 3 sets x 12 reps"
+          ]
+        }
+      ]
+    },
+    "advanced_normal": {
+      "title": "🔥 Advanced High-Intensity Program",
+      "description": "Push your limits with progressive overload!",
+      "days": [
+        {
+          "day": "Monday",
+          "focus": "Chest Focus",
+          "exercises": [
+            "Barbell Bench Press: 5 sets x 5 reps",
+            "Incline Press: 4 sets x 6-8 reps",
+            "Decline Press: 3 sets x 8 reps",
+            "Chest Flyes: 3 sets x 10-12 reps"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "focus": "Back Focus",
+          "exercises": [
+            "Deadlifts: 4 sets x 3-5 reps",
+            "T-Bar Rows: 4 sets x 6-8 reps",
+            "Weighted Pull-ups: 4 sets x 6-8 reps",
+            "Seal Rows: 3 sets x 10 reps"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "focus": "HIIT & Core",
+          "exercises": [
+            "Sprinting: 10 x 30 seconds",
+            "Battle Ropes: 4 sets x 40 seconds",
+            "Ab Wheel Rollout: 4 sets x 10 reps",
+            "Hanging Leg Raises: 3 sets x 12 reps"
+          ]
+        },
+        {
+          "day": "Thursday",
+          "focus": "Legs Heavy",
+          "exercises": [
+            "Squat: 5 sets x 5 reps",
+            "Front Squat: 4 sets x 6-8 reps",
+            "Bulgarian Split Squats: 3 sets x 8 reps",
+            "Leg Press: 3 sets x 10 reps"
+          ]
+        },
+        {
+          "day": "Friday",
+          "focus": "Shoulders & Arms",
+          "exercises": [
+            "Military Press: 4 sets x 5-6 reps",
+            "Push Press: 3 sets x 6-8 reps",
+            "Barbell Curls: 4 sets x 6-8 reps",
+            "Overhead Tricep Extension: 3 sets x 8-10 reps"
+          ]
+        },
+        {
+          "day": "Saturday",
+          "focus": "Active Recovery",
+          "exercises": [
+            "Swimming: 30 minutes",
+            "Stretching & Mobility: 30 minutes",
+            "Light Yoga: 30 minutes"
+          ]
+        }
+      ]
+    }
+  }
+}
